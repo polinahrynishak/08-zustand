@@ -8,8 +8,15 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Create New Note | NoteHub",
     description: "Start writing your thoughts and save them as notes.",
-    // url: "https://07-routing-nextjs-green-gamma.vercel.app/notes/action/create",
-    images: ["https://ac.goit.global/fullstack/react/notehub-og-meta.jpg"],
+    url: "https://08-zustand-jade-ten.vercel.app/notes/action/create",
+    images: [
+      {
+        url: "https://ac.goit.global/fullstack/react/notehub-og-meta.jpg",
+        width: 1200,
+        height: 630,
+        alt: "NoteHub Preview",
+      },
+    ],
   },
 };
 

@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "NoteHub",
     description: "Simple and efficient note management application",
-    // url: "https://07-routing-nextjs-6kdc.vercel.app/",
+    url: "http://localhost:3000",
     siteName: "NoteHub",
     images: [
       {

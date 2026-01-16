@@ -27,9 +27,7 @@ export async function generateMetadata({
     openGraph: {
       title,
       description,
-      // url: `https://07-routing-nextjs-green-gamma.vercel.app/notes/filter/${
-      //   slug?.join("/") || "all"
-      // }`,
+      url: `http://localhost:3000/notes/filter/${slug?.join("/") || "all"}`,
       images: [
         {
           url: "https://ac.goit.global/fullstack/react/notehub-og-meta.jpg",
